@@ -7,7 +7,7 @@ TON Trade Wars 是一款面向加密货币爱好者、新手交易者与 Telegra
 * **Bot 入口**：[https://t.me/TonTradeWarsbot](https://t.me/TonTradeWarsbot)
 * **Mini App 直连**：[https://t.me/TonTradeWarsbot/app](https://t.me/TonTradeWarsbot/app)
 * **Mini App 域名入口（`t.me.app` 格式）**：`https://t.me.app/TonTradeWarsbot/app`
-* **Web App 部署地址**：[https://ton-trade-wars.pages.dev/](https://ton-trade-wars.pages.dev/)
+* 
 
 ---
 
